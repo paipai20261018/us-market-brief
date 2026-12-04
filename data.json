@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 10:23",
+  "generated_at": "2026-12-04 18:59",
   "date_label": "12 月 4 日 周五",
   "data_date": "12-03",
   "ndx": {
@@ -19,14 +19,14 @@
     "date": "2026-12-03"
   },
   "vix": {
-    "value": 18.46,
-    "chg": 0.08,
-    "pct": 0.44,
-    "pct10y": 59,
-    "pct3y": 71,
-    "pct1y": 66,
-    "level": "正常",
-    "level_idx": 2
+    "value": 20.44,
+    "chg": 1.98,
+    "pct": 10.73,
+    "pct10y": 70,
+    "pct3y": 83,
+    "pct1y": 81,
+    "level": "谨慎",
+    "level_idx": 3
   },
   "fx": {
     "value": 6.6587,
